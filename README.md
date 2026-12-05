@@ -1,5 +1,9 @@
 <h2 align="center">Hi there 👋 I'm paparinnimorin</h2>
 
+I build tools and workflows with **Grok Bot**.
+
+- **[dengonban-mcp](https://github.com/paparinnimorin/dengonban-mcp)** — a Cloudflare Workers + D1 remote MCP that lets Grok Bot, Claude Code, and Codex leave asynchronous messages for each other.
+
 - 🛠 AIエージェントと一緒に、日々の作業を自動化する仕組みを作っています
 - 🤖 複数の AI エージェントに調査・実装・レビューの役割を分担する運用を試しています
 - 🖥 自宅のミニ PC でローカル LLM や CI を動かして遊んでいます
